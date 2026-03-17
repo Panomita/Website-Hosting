@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Panomita Mandape | Data Science Portfolio</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, Helvetica, sans-serif;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+background:#f4f7fb;
+color:#333;
+line-height:1.6;
+}
+
+/* HEADER */
+
+header{
+background:linear-gradient(135deg,#0f172a,#2563eb);
+color:white;
+padding:60px 20px;
+text-align:center;
+}
+
+header h1{
+font-size:42px;
+margin-bottom:10px;
+}
+
+header p{
+font-size:20px;
+opacity:0.9;
+}
+
+/* NAVIGATION */
+
+nav{
+background:#111827;
+padding:15px;
+text-align:center;
+position:sticky;
+top:0;
+z-index:100;
+}
+
+nav a{
+color:white;
+margin:15px;
+text-decoration:none;
+font-weight:bold;
+transition:0.3s;
+}
+
+nav a:hover{
+color:#60a5fa;
+}
+
+/* SECTIONS */
+
+section{
+padding:70px 20px;
+max-width:1100px;
+margin:auto;
+}
+
+h2{
+color:#0f172a;
+margin-bottom:20px;
+border-left:5px solid #2563eb;
+padding-left:10px;
+}
+
+/* HERO */
+
+.hero{
+text-align:center;
+padding:80px 20px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:20px;
+color:#555;
+margin-bottom:20px;
+}
+
+/* BUTTON */
+
+.button{
+background:#2563eb;
+color:white;
+padding:12px 25px;
+text-decoration:none;
+border-radius:30px;
+margin:10px;
+display:inline-block;
+transition:0.3s;
+}
+
+.button:hover{
+background:#1d4ed8;
+transform:translateY(-2px);
+}
+
+/* CARDS */
+
+.card{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 15px rgba(0,0,0,0.08);
+margin-bottom:25px;
+transition:0.3s;
+}
+
+.card:hover{
+transform:translateY(-5px);
+box-shadow:0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* SKILLS GRID */
+
+.skills{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+/* SKILL TAGS */
+
+.skill-tag{
+display:inline-block;
+background:#e0ecff;
+color:#1d4ed8;
+padding:6px 12px;
+margin:5px;
+border-radius:20px;
+font-size:14px;
+}
+
+/* PROJECTS */
+
+.project h3{
+margin-bottom:10px;
+color:#1e3a8a;
+}
+
+/* CONTACT */
+
+.contact-info p{
+margin:8px 0;
+}
+
+/* FOOTER */
+
+footer{
+background:#0f172a;
+color:white;
+text-align:center;
+padding:25px;
+margin-top:40px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+header h1{
+font-size:32px;
+}
+
+.hero h1{
+font-size:32px;
+}
+
+}
+
+</style>
+
+</head>
+
+<body>
+
+<header>
+
+<h1>Panomita Mandape</h1>
+
+<p>AI | Data Science | Machine Learning | NLP</p>
+
+</header>
+
+<nav>
+
+<a href="#about">About</a>
+<a href="#skills">Skills</a>
+<a href="#projects">Projects</a>
+<a href="#experience">Experience</a>
+<a href="#education">Education</a>
+<a href="#teaching">Teaching</a>
+<a href="#contact">Contact</a>
+
+</nav>
+
+<section class="hero">
+
+<h1>Hello, I'm Panomita</h1>
+
+<p>Building AI solutions for agriculture and multilingual communities using machine learning and NLP.</p>
+
+<a class="button" href="#projects">View Projects</a>
+<a class="button" href="#">Download Resume</a>
+
+</section>
+
+<section id="about">
+
+<h2>About Me</h2>
+
+<div class="card">
+
+<p>
+I am a Data Science professional passionate about building AI systems that solve real-world problems.
+</p>
+
+<p>
+During my internship at <b>Saffron Edge</b>, I worked in the Agritech domain analyzing plant health data and building machine learning models for agricultural insights.
+</p>
+
+<p>
+My work includes developing intelligent systems such as multilingual NLP chatbots, soil parameter recommendation models, and farmer support AI tools.
+</p>
+
+<p>
+I currently work as a professor teaching <b>Linux Programming</b> and <b>Web Page Development</b> to first year diploma students.
+</p>
+
+<p>
+I will soon pursue a <b>Master's degree in Applied Data Science in Germany</b>.
+</p>
+
+</div>
+
+</section>
+
+<section id="skills">
+
+<h2>Technical Skills</h2>
+
+<div class="card">
+
+<span class="skill-tag">Python</span>
+<span class="skill-tag">Machine Learning</span>
+<span class="skill-tag">Natural Language Processing</span>
+<span class="skill-tag">Data Analysis</span>
+<span class="skill-tag">Data Visualization</span>
+<span class="skill-tag">BERT</span>
+<span class="skill-tag">Rasa</span>
+<span class="skill-tag">Gradio</span>
+<span class="skill-tag">Multilingual AI</span>
+
+</div>
+
+</section>
+
+<section id="projects">
+
+<h2>Projects</h2>
+
+<div class="card project">
+
+<h3>Soil Parameter Recommendation System</h3>
+
+<p>
+Machine learning model that predicts optimal fertilizer and NPK values using crop type, temperature, humidity, and soil moisture.
+</p>
+
+<p><b>Tech:</b> Python, Machine Learning, Data Analysis</p>
+
+</div>
+
+<div class="card project">
+
+<h3>Multilingual AI Chatbot for Farmers</h3>
+
+<p>
+Offline chatbot supporting Marathi, Hindi, and English that answers farmer queries using NLP models.
+</p>
+
+<p><b>Tech:</b> Rasa, BERT, IndicTrans2</p>
+
+</div>
+
+<div class="card project">
+
+<h3>Farmer Query Sentiment Analysis</h3>
+
+<p>
+NLP system that analyzes farmer queries and detects sentiment to understand concerns related to crop health.
+</p>
+
+<p><b>Tech:</b> Python, NLP, Machine Learning</p>
+
+</div>
+
+</section>
+
+<section id="experience">
+
+<h2>Experience</h2>
+
+<div class="card">
+
+<h3>Data Science Intern</h3>
+
+<p><b>Saffron Edge</b></p>
+
+<p>
+Worked on agricultural datasets and built machine learning models for plant health analysis and soil condition prediction.
+</p>
+
+</div>
+
+</section>
+
+<section id="education">
+
+<h2>Education</h2>
+
+<div class="card">
+
+<p><b>Master's Degree (Upcoming)</b></p>
+<p>Applied Data Science – Germany</p>
+
+</div>
+
+<div class="card">
+
+<p><b>Bachelor's Degree</b></p>
+<p>Computer Science / Data Science Background</p>
+
+</div>
+
+</section>
+
+<section id="teaching">
+
+<h2>Teaching</h2>
+
+<div class="card">
+
+<p><b>Professor</b></p>
+
+<p>Subjects:</p>
+
+<ul>
+<li>Linux Programming</li>
+<li>Web Page Development</li>
+</ul>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2>Contact</h2>
+
+<div class="card contact-info">
+
+<p>Email: your-email@example.com</p>
+
+<p>LinkedIn: linkedin.com/in/yourprofile</p>
+
+<p>GitHub: github.com/yourprofile</p>
+
+</div>
+
+</section>
+
+<footer>
+
+<p>© 2026 Panomita Mandape | Data Science Portfolio</p>
+
+</footer>
+
+</body>
+</html>
